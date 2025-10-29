@@ -15,7 +15,7 @@ from tqdm import tqdm
 plt.switch_backend('agg')
 
 if len(sys.argv) < 2:
-    print("Usage: python llm_custom.py <model>")
+    print("Usage: python llm_custom_vllm_already_loaded.py <model>")
     sys.exit(1)
 
 MODEL = sys.argv[1]
